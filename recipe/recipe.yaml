@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyan3
-  version: "2.9.0"
+  version: "2.10.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyan3-${{ version }}.tar.gz
-  sha256: 59a23071f083a121f609ccfbea607af16f8d549991696c7bc59db67619ad4c63
+  sha256: 7bdbef4da51f859f98c43fe597fdb85dc22165f5d51ed41edc426da20c7b1138
 
 build:
   number: 0
